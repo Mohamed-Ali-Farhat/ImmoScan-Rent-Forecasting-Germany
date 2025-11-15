@@ -1,0 +1,15 @@
+creation_timestamp: 1762948917534
+current_stage: None
+deployment_job_state: null
+description: ''
+last_updated_timestamp: 1762948917534
+model_id: m-0b23bbe1904443bf92760ed9db57a414
+name: GermanHousingModel
+run_id: 381c14c1b4d744408efdfa07b7e17a88
+run_link: ''
+source: models:/m-0b23bbe1904443bf92760ed9db57a414
+status: READY
+status_message: null
+storage_location: mlflow-artifacts:/0/models/m-0b23bbe1904443bf92760ed9db57a414/artifacts
+user_id: null
+version: 1

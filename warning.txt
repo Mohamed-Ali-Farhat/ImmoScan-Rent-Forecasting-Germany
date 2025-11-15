@@ -1,0 +1,4 @@
+# Run these 3 commands before ANY MLflow project on Windows
+rmdir /s mlflow
+rmdir /s "%USERPROFILE%\mlruns"
+python -c "import mlflow; mlflow.set_tracking_uri('file:./mlflow'); mlflow.create_experiment('Default')"

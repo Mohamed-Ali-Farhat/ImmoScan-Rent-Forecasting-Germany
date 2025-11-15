@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/0/models/m-cf369e6563744c9c87cd82734e525bec/artifacts
+creation_timestamp: 1762952975767
+experiment_id: '0'
+last_updated_timestamp: 1762952984076
+model_id: m-cf369e6563744c9c87cd82734e525bec
+model_type: ''
+name: full_pipeline
+source_run_id: d6f7b0fc77d347f4b6412fed2a89599e
+status: 2
+status_message: null

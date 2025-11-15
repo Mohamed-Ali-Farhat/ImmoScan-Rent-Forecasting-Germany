@@ -1,0 +1,10 @@
+artifact_location: file:C:/Users/USER/Desktop/german-housing-prediction/mlflow/0/models/m-c5c0d17b65364fb8afd29d2a35b5b4c9/artifacts
+creation_timestamp: 1762955990521
+experiment_id: '0'
+last_updated_timestamp: 1762955993328
+model_id: m-c5c0d17b65364fb8afd29d2a35b5b4c9
+model_type: null
+name: housing_model
+source_run_id: cc2f53b43f934517a00631f9c16cada3
+status: 2
+status_message: null

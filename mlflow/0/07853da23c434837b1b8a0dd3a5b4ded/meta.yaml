@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/USER/Desktop/german-housing-prediction/mlflow/0/07853da23c434837b1b8a0dd3a5b4ded/artifacts
+end_time: 1762953191875
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 07853da23c434837b1b8a0dd3a5b4ded
+run_name: FINAL-WORKING-RUN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762953188026
+status: 3
+tags: []
+user_id: USER

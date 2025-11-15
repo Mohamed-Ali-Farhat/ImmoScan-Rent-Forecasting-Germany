@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/0/models/m-5f6f1edf9ab24768b175d2c25c119e6c/artifacts
+creation_timestamp: 1762952671860
+experiment_id: '0'
+last_updated_timestamp: 1762952679735
+model_id: m-5f6f1edf9ab24768b175d2c25c119e6c
+model_type: ''
+name: xgboost_only
+source_run_id: 8cb55d03972f4123aee80fb90b46f912
+status: 2
+status_message: null

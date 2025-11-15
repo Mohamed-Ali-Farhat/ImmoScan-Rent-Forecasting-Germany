@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+mlflow>=2.15
+scikit-learn
+xgboost
+pandas
+pydantic
+pyarrow

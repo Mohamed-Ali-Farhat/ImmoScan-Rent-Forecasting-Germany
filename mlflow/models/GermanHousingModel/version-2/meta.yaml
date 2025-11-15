@@ -1,0 +1,15 @@
+creation_timestamp: 1762955993391
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762955993391
+model_id: m-c5c0d17b65364fb8afd29d2a35b5b4c9
+name: GermanHousingModel
+run_id: cc2f53b43f934517a00631f9c16cada3
+run_link: null
+source: models:/m-c5c0d17b65364fb8afd29d2a35b5b4c9
+status: READY
+status_message: null
+storage_location: file:C:/Users/USER/Desktop/german-housing-prediction/mlflow/0/models/m-c5c0d17b65364fb8afd29d2a35b5b4c9/artifacts
+user_id: null
+version: 2
